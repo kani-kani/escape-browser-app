@@ -1,0 +1,1 @@
+export type TopChoice = 'YES' | 'NO' | null;
